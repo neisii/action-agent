@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: action-oriented-agent
+
+server:
+  port: 8080
+
+openai:
+  api-key: ${OPENAI_API_KEY}
+  base-url: https://api.openai.com/v1
+  model: o4-mini
+  timeout-seconds: 60
+
+agent:
+  default-working-dir: /tmp/agent-workspace
+  max-tool-iterations: 5
